@@ -167,6 +167,20 @@ Tempo stimato per una soluzione base funzionante: **60–90 minuti**.
 
 Non è necessario completare tutto perfettamente.
 
+## 🧠 Valutazione
+
+La challenge sarà valutata da una persona del team Naxos attraverso le seguenti categorie:
+
+- API Handling;
+- State Management;
+- Form & Validation;
+- UX;
+- Code Quality;
+- Thinking / Decision Making.
+
+La valutazione terrà conto sia delle competenze tecniche sia della capacità di affrontare problemi, prendere decisioni e motivare le proprie scelte.
+
+
 ## 📦 Output
 
 Invia:
@@ -174,18 +188,7 @@ Invia:
 - il link alla repository GitHub;
 - il codice funzionante.
 
-## 🧠 Valutazione
 
-Riceverai un feedback strutturato su:
-
-- **API Handling**
-- **State Management**
-- **Form & Validation**
-- **Code Quality**
-- **UX**
-- **Thinking**
-
-La valutazione tiene conto sia dell'esecuzione tecnica sia del modo in cui prendi decisioni.
 
 ## 💬 Feedback
 
